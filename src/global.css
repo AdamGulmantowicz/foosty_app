@@ -1,0 +1,70 @@
+:root {
+  --bg-color: #ffffff;
+  --bg-color-dark: #faf8f2;
+  --accent-color: #ffc532;
+  --primary-color: #f54749;
+
+  --text-color-dark: #333333;
+  --text-color: #7a7a7a;
+  --text-color-light: #949494;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+}
+
+h1 {
+  font-size: 3.2rem;
+}
+
+h2 {
+  font-size: 2.8rem;
+}
+
+p {
+  font-size: 1.6rem;
+  font-weight: 300;
+}
+
+span {
+  font-size: 1.3rem;
+  font-weight: 300;
+}
+
+/* Ponizej jest kilka prosty komponentów które wystarczy ostylować tak jak na Figmie. Sa to o tyle proste komponenty, ze zachowamy je wewnatrz klas cssowych. */
+
+/* TODO #1 Komponent chip. Przygotuj css dla tego komponentu, wyswietla między innymi ratingi, czas dostawy lub kalorie. */
+
+.chip {
+}
+
+/* TODO #2 Przygotuj komponent pokazujacy aktualna cenę produktu. Musisz pamiętać ze znak $ wyswietla się na pseudoelemencie https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/Pseudo-elements 
+  Jest to specjalny element który jest tworzony tylko po przez CSS, nie ma do niego dostępu z poziomu JSa.
+*/
+
+.price {
+}
+
+.price::before {
+  content: "$";
+  display: inline-block;
+}
+
+/* TODO #3 Ostyluj taga, który jest uzywany z tagiem button. */
+
+.tag {
+}

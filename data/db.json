@@ -1,0 +1,182 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Klasyczne"
+    },
+    {
+      "id": 2,
+      "name": "Wegańskie"
+    },
+    {
+      "id": 3,
+      "name": "Przekąski"
+    },
+    {
+      "id": 4,
+      "name": "Napoje"
+    }
+  ],
+  "products": [
+    {
+      "id": 101,
+      "name": "Margherita",
+      "categoryId": 1,
+      "price": 25,
+      "available": true,
+      "image": "/images/margherita.jpg",
+      "description": "Sos pomidorowy, mozzarella, bazylia",
+      "baseDoughOptions": [
+        {
+          "type": "Cienkie",
+          "modifier": 0
+        },
+        {
+          "type": "Grube",
+          "modifier": 5
+        }
+      ],
+      "extras": [
+        {
+          "name": "Ser extra",
+          "price": 3
+        },
+        {
+          "name": "Pieczarki",
+          "price": 2
+        },
+        {
+          "name": "Salami",
+          "price": 4
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "name": "Wegańska z warzywami",
+      "categoryId": 2,
+      "price": 28,
+      "available": true,
+      "image": "/images/veg.jpg",
+      "description": "Warzywa sezonowe, sos pomidorowy",
+      "baseDoughOptions": [
+        {
+          "type": "Cienkie",
+          "modifier": 0
+        },
+        {
+          "type": "Grube",
+          "modifier": 5
+        }
+      ],
+      "extras": [
+        {
+          "name": "Tofu",
+          "price": 3
+        },
+        {
+          "name": "Papryka",
+          "price": 2
+        },
+        {
+          "name": "Czerwona cebula",
+          "price": 2
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "name": "Pepperoni",
+      "categoryId": 1,
+      "price": 30,
+      "available": false,
+      "image": "/images/pepperoni.jpg",
+      "description": "Pepperoni, mozzarella",
+      "baseDoughOptions": [
+        {
+          "type": "Cienkie",
+          "modifier": 0
+        },
+        {
+          "type": "Grube",
+          "modifier": 5
+        }
+      ],
+      "extras": [
+        {
+          "name": "Extra salami",
+          "price": 4
+        },
+        {
+          "name": "Jalapeño",
+          "price": 3
+        }
+      ]
+    }
+  ],
+  "orders": [
+    {
+      "products": [
+        {
+          "product": {
+            "id": 102,
+            "name": "Wegańska z warzywami",
+            "categoryId": 2,
+            "price": 28,
+            "available": true,
+            "image": "/images/veg.jpg",
+            "description": "Warzywa sezonowe, sos pomidorowy",
+            "baseDoughOptions": [
+              {
+                "type": "Cienkie",
+                "modifier": 0
+              },
+              {
+                "type": "Grube",
+                "modifier": 5
+              }
+            ],
+            "extras": [
+              {
+                "name": "Tofu",
+                "price": 3
+              },
+              {
+                "name": "Papryka",
+                "price": 2
+              },
+              {
+                "name": "Czerwona cebula",
+                "price": 2
+              }
+            ]
+          },
+          "dough": {
+            "type": "Grube",
+            "modifier": 5
+          },
+          "extras": [
+            {
+              "name": "Tofu",
+              "price": 3
+            },
+            {
+              "name": "Papryka",
+              "price": 2
+            },
+            {
+              "name": "Czerwona cebula",
+              "price": 2
+            }
+          ],
+          "quantity": 2
+        }
+      ],
+      "address": "Artyleryjska 3m/29\nOlsztyn",
+      "paymentMethod": "blik",
+      "status": "Przyjęte",
+      "createdAt": "2025-11-05T17:00:05.693Z",
+      "id": 1
+    }
+  ]
+}
