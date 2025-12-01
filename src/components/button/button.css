@@ -1,2 +1,17 @@
 .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 1.6rem;
+    border: none;
+    cursor: pointer;
+
+    font-family: inherit;
+}
+
+.button-icon-only {
+    padding: 0.8rem;
+    width: 4.4rem;
+    height: 4.4rem;
 }

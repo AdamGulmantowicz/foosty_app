@@ -5,6 +5,24 @@ import "./button.css";
 // Ostyluj wszystkie warianty, dodaj opcję do zmiany typu buttona oraz id.
 // Warto przeczytać -> https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals
 // https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/button
-export const button = ({ content, id } = { id: "", content: "" }) => {
-  return `<button id="${id}" class"button">${content}</button>`;
+export const button = ({
+                         content = "",
+                         id = "",
+                         type = "button",
+                         variant = "primary",
+                         size = "md",
+                         iconOnly = false,
+                       } = {}) => {
+  const classes = [
+    "button",
+    `button--${variant}`,
+    `button--${size}`,
+    iconOnly ? "button-icon-only" : "",
+  ]
+      .filter(Boolean)
+      .join(" ");
+
+  const innerContent = iconOnly ? "" : content;
+
+  return `<button id="${id}" type="${type}" class="${classes}">${innerContent}</button>`;
 };

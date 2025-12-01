@@ -3,7 +3,7 @@ import "./quantity-selector.css";
 // TODO #6 Ostyluj i przygotuj działanie quantity selectora, który pojawia się w paru miejscach na stronie(między innymi na karcie produktu oraz w koszyku).
 // Powinien mieć dwa warianty rozmiaru, które musisz zawrzeć w opcjach.
 export const quantitySelector = ({ id } = { id: "" }) => {
-  return `<div id="${id}" class"quantity-selector">...</div>`;
+  return `<div id="${id}" class="quantity-selector">...</div>`;
 };
 
 export const quantitySelectorController = (
