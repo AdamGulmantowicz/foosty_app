@@ -8,6 +8,8 @@
   cursor: pointer;
 
   font-family: inherit;
+
+  background-color: var(--accent-color);
 }
 
 .button-icon-only {

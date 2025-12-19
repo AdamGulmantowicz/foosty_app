@@ -6,21 +6,21 @@ import "./button.css";
 // Warto przeczytać -> https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals
 // https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/button
 export const button = ({
-                         content = "",
-                         id = "",
-                         type = "button",
-                         variant = "primary",
-                         size = "md",
-                         iconOnly = false,
-                       } = {}) => {
+  content = "",
+  id = "",
+  type = "button",
+  variant = "primary",
+  size = "md",
+  iconOnly = false,
+} = {}) => {
   const classes = [
     "button",
     `button--${variant}`,
     `button--${size}`,
     iconOnly ? "button-icon-only" : "",
   ]
-      .filter(Boolean)
-      .join(" ");
+    .filter(Boolean)
+    .join(" ");
 
   const innerContent = iconOnly ? "" : content;
 
